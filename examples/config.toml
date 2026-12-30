@@ -1,0 +1,14 @@
+# Copy to repo-health.toml and pass with --config.
+[weights]
+# Raise or lower a check; 0 disables it entirely.
+license = 4.0
+contributors = 0.0
+
+[thresholds]
+stale_days = 90
+maintained_days = 90
+readme_min_chars = 400
+max_open_issue_age_days = 365
+
+[ignore]
+checks = ["gitignore"]

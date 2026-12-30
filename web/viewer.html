@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>repo-health JSON viewer</title>
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<h1>Repository health viewer</h1>
+<p>Load a JSON report produced by
+<code>repo-health audit --format json</code> (single repo or a list).</p>
+<input type="file" id="file" accept="application/json">
+<div id="app"></div>
+<script src="viewer.js"></script>
+</body>
+</html>

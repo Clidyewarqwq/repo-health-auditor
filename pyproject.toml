@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-health-auditor"
+version = "0.1.0"
+description = "Score GitHub repositories on maintenance, documentation, CI and security hygiene"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["github", "repository-health", "scorecard", "ci", "security"]
+dependencies = []
+
+[project.scripts]
+repo-health = "repo_health.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
